@@ -33,3 +33,10 @@ lerna-debug.log*
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
+
+*.dec
+*.enc
+*.sha256
+data2.csv
+stats.json
+data.json
