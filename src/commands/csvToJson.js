@@ -109,8 +109,6 @@ export const csvToJson = async (args, state) => {
 
         await pipeline(readable, transform, writable);
     } catch (err) {
-        console.error(err);
-
         throw new Error(OPERATION_FAILED);
     }
 
