@@ -1,0 +1,5 @@
+2026-02-01T12:34:56.789Z INFO user-service 200 123 GET /api/users
+2026-02-01T12:34:57.789Z WARN order-service 404 456 POST /api/orders
+2026-02-01T12:34:58.789Z ERROR payment-service 500 789 GET /api/payments
+2026-02-01T12:34:59.789Z INFO user-service 200 100 GET /api/users
+2026-02-01T12:35:00.789Z INFO order-service 301 200 GET /api/orders

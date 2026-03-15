@@ -37,6 +37,6 @@ lerna-debug.log*
 *.dec
 *.enc
 *.sha256
-logs.txt
+data2.csv
 stats.json
 data.json
